@@ -1,0 +1,146 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+/* font-family: "Montserrat", sans-serif;
+font-family: "Instrument Serif", serif; */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Felipa&family=Playball&display=swap');
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+/* :root {
+  --main_color: #c3bbab;
+  --p_color: #896062;
+  --bg_color: #23300b;
+  --white_color: #422c1d;
+  --color_heading: #d2afb1;
+  --border_color: #8d986b;
+} */
+body {
+  background: #f3f2ee;
+  font-family: "Montserrat", sans-serif;
+  padding-top: 150px;
+}
+
+img {
+  width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #070505;
+  font-family: "DM Sans", sans-serif;
+}
+
+span {
+  color: white;
+}
+
+p {
+  color: var(--p_color);
+}
+
+input,
+button,
+select,
+textarea {
+  outline: none;
+  border: none;
+}
+a {
+  text-decoration: none;
+  color: #5b2c36;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+  max-width: 1350px;
+}
+/* any button */
+.btn {
+  padding: 15px 25px;
+  text-transform: capitalize;
+  border-radius: 2px;
+  cursor: pointer;
+  background: #1f3e43;
+  color: white; /*لون النص في الزر*/
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  transition: 0.3s;
+  width: max-content;
+  border-radius: 30px;
+}
+.btn:hover {
+  scale: 1.1;
+}
+
+/* loading */
+
+.skeltion {
+  background-color: #e2e5e7;
+  background-image: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.5),
+    rgba(255, 255, 255, 0)
+  );
+
+  background-size: 40px 100%;
+  background-repeat: no-repeat;
+  background-position: left -40px top 0;
+  animation: shine 1s ease infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: right -40px top 0;
+  }
+}
+
+/* Toast */
+
+.please_login_message {
+  margin: 30px 0;
+  color: #b32a2a;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.toast-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 300px;
+  max-width: 300px;
+}
+
+.toast-img {
+  width: auto;
+  height: 50px;
+  object-fit: cover;
+}
+
+.toast-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 14px;
+}
+.toast-wrapper strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+
+.toast-content .btn {
+  margin-top: 5px;
+  font-size: 13px;
+}

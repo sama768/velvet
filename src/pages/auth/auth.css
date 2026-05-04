@@ -1,0 +1,116 @@
+.auth_page {
+  min-height: calc(100vh - 160px);
+  padding: 10px 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth_card {
+  width: 100%;
+  max-width: 700px;
+  background: #e9e5e0;
+  padding: 32px;
+  border-radius: 10px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+  border: 1px solid #482514;
+}
+
+.auth_card h2 {
+  margin-bottom: 24px;
+  color: #482514;
+  text-align: center;
+}
+
+.auth_card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form_row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.auth_card label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  color: #444;
+  gap: 8px;
+}
+
+.auth_card input[type="text"],
+.auth_card input[type="email"],
+.auth_card input[type="password"],
+.auth_card select {
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f3f2ee;
+  color: #333;
+}
+
+.auth_card select {
+  appearance: none;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f3f2ee url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath fill='%23666' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E") no-repeat right 14px center;
+  background-size: 10px 6px;
+  padding-right: 40px;
+  color: #333;
+}
+
+.auth_card select:invalid {
+  color: #888;
+}
+
+.auth_card .checkbox_label {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.auth_card .checkbox_label input {
+  width: auto;
+}
+
+.auth_card button {
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  background: #482514;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth_card button:hover {
+  /* background: #e4d5c7; */
+  scale: 1.02;
+}
+
+.auth_card .auth_footer {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #5d5d5d;
+  text-align: center;
+}
+
+.auth_card .auth_footer a {
+  color: #1f3e43;
+    font-weight: semi-bold;
+}
+
+.auth_card .error_message {
+  color: #b32a2a;
+  font-size: 14px;
+}
+
+.auth_card .success_message {
+  color: #2a7b32;
+  font-size: 14px;
+}
